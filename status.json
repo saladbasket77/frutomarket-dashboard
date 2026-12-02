@@ -1,11 +1,11 @@
 {
-  "updated": "12.02 14:48",
-  "unshipped": 22,
+  "updated": "12.02 15:23",
+  "unshipped": 2,
   "harufarm_wait": 2,
-  "daily_wait": 20,
+  "daily_wait": 0,
   "farmts_cs": 5,
   "harufarm_cs": 0,
   "toss_qna": 0,
   "coupang_pay": 0,
-  "summary": "사과 2건 완료 · 감귤 22건 대기"
+  "summary": "데일리 감귤 20건 취소 · 하루팜 2건 대기"
 }
