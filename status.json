@@ -1,11 +1,14 @@
 {
-  "updated": "12.05 08:20",
-  "unshipped": 0,
+  "updated": "12.05 09:30",
+  "unshipped": 38,
   "harufarm_wait": 0,
   "daily_wait": 0,
+  "farmts_wait": 10,
   "farmts_cs": 0,
   "harufarm_cs": 0,
+  "daily_cs": 2,
   "toss_qna": 0,
-  "coupang_pay": 0,
-  "summary": "토스 상품준비중 0 · 배송중 2건 · 클레임 0건 · 결제완료 19건(콜라비 9·블루베리 10)"
+  "toss_paid": 19,
+  "coupang_pay": 9,
+  "summary": "미출고 38(팜츠 10·토스 19·쿠팡 9) · CS 데일리 2 · 팜츠 0 · 하루팜 0 · 토스 Q&A 0"
 }
