@@ -1,14 +1,14 @@
 {
-  "updated": "12.09 07:20",
-  "unshipped": 10,
+  "updated": "12.09 08:20",
+  "unshipped": 22,
   "harufarm_wait": 0,
   "daily_wait": 0,
-  "farmts_wait": 9,
+  "farmts_wait": 21,
   "farmts_cs": 0,
   "harufarm_cs": 0,
   "daily_cs": 2,
   "toss_qna": 0,
   "toss_paid": 0,
   "coupang_pay": 0,
-  "summary": "미출고 10(팜츠 9·토스 0·쿠팡 1) · CS 데일리 2 · 팜츠 0 · 하루팜 0 · 토스 Q&A 0"
+  "summary": "미출고 22(팜츠 21·토스 0·쿠팡 1) · CS 데일리 2 · 팜츠 0 · 하루팜 0 · 토스 Q&A 0"
 }
