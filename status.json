@@ -1,14 +1,14 @@
 {
-  "updated": "12.09 17:42",
-  "unshipped": 18,
+  "updated": "12.10 04:20",
+  "unshipped": 10,
   "harufarm_wait": 0,
   "daily_wait": 1,
-  "farmts_wait": 17,
-  "farmts_cs": 2,
+  "farmts_wait": 9,
+  "farmts_cs": 3,
   "harufarm_cs": 0,
   "daily_cs": 3,
   "toss_qna": 0,
   "toss_paid": 0,
   "coupang_pay": 0,
-  "summary": "미출고 18(팜츠 17·토스 0·쿠팡 1) · 데일리 미출고 1(한라봉) · CS 데일리 3 · 팜츠 2(대봉유통 답변 대기) · 토스 Q&A 0 · 하루팜 결제대기 1건 14,300원"
+  "summary": "미출고 10(팜츠 9·토스 0·쿠팡 1) · 데일리 미출고 1(한라봉) · CS 데일리 3 · 팜츠 3(유아독존 취소요청 1·대봉유통 2) · 토스 Q&A 0 · 하루팜 결제대기 1건 14,300원"
 }
